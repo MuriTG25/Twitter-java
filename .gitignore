@@ -1,0 +1,65 @@
+# =========================
+# Build e artefatos
+# =========================
+target/
+build/
+out/
+*.jar
+*.war
+*.ear
+
+# =========================
+# Logs e arquivos temporários
+# =========================
+*.log
+*.tmp
+*.swp
+*.swo
+
+# =========================
+# IntelliJ IDEA
+# =========================
+.idea/
+*.iml
+*.iws
+
+# =========================
+# Eclipse
+# =========================
+.project
+.classpath
+.settings/
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# SO
+# =========================
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# =========================
+# Configurações locais
+# =========================
+src/main/resources/application.properties
+src/main/resources/private_key.pem
+src/main/resources/public_key.pem
+.env
+
+# =========================
+# Banco de dados locais
+# =========================
+*.h2.db
+*.mv.db
+
+# =========================
+# Maven e Gradle caches
+# =========================
+.mvn/wrapper/maven-wrapper.properties
+.gradle/
